@@ -1,0 +1,31 @@
+# default
+__pycache__
+*/__pycache__
+.DS_Store
+.vscode
+
+# logs
+*.log
+cluster_runs/
+out/
+container/
+runs/
+output/
+outputs/
+log_dir/
+
+# others
+*.npy
+*.sif
+*.out
+stg_ncde_cluster/runoff_weser_tables.txt
+
+# Virtual Environments (uv and standard python)
+.venv/
+venv/
+ENV/
+env/
+
+# uv state artifacts
+.uv/
+simulation/sim_output/
